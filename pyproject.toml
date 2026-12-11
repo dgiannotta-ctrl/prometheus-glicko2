@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prometheus-glicko2"
+version = "2.0.0"
+description = "Open-Source Glicko-2 Rating Engine for Padel & Tennis (Team-vs-Team + Fridge Theory)"
+readme = "README.md"
+license = {text = "AGPL-3.0-or-later"}
+authors = [
+    {name = "Prometheus Sport — Daniele Giannotta", email = "info@prometheus-sport.com"}
+]
+requires-python = ">=3.9"
+keywords = ["glicko2", "padel", "tennis", "rating", "ranking", "elo", "sports"]
+classifiers = [
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.urls]
+Homepage = "https://tpsuisse.prometheus-sport.com"
+Repository = "https://github.com/dgiannotta-ctrl/prometheus-glicko2"
